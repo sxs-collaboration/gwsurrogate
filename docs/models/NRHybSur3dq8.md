@@ -163,7 +163,7 @@ components $\chi_x, \chi_y$ must be zero, and nonzero values raise an error.
 
 | Name | Type | Description |
 |---|---|---|
-| `domain` | ndarray | Time samples for `h`. $t=0$ is set at the waveform peak. |
+| `domain` | ndarray | Time samples for `h`. $t=0$ is set at the peak of $\sum_{l,m} |h_{l,m}|^2$. |
 | `h` | ndarray or dict | If `inclination` is set: the complex strain $h = h_+ - i h_\times$ at $(\iota, \pi/2 - \phi_\mathrm{ref})$, including the $m<0$ modes. Otherwise: a dict of modes keyed by `(ell, m)`, e.g. `h[(2, 2)]`, including the $m<0$ modes. Physical units if `M`/`dist_mpc` given, else code units $rh/M$. |
 | `dynamics` | `None` | Always `None`, since this is a nonprecessing model. |
 
